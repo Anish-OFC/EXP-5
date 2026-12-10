@@ -105,29 +105,11 @@ The reference readings shown below are from the linked example repository, not m
 
 ## Formulae
 
-**1. Percentage line regulation**
+- **% Line regulation = (ΔVo / ΔVin) × 100**
+- **% Load regulation = (VNL − VFL) / VFL × 100**
+- **Series resistance Rs = (Vin − Vz) / (Iz + IL)**
 
-\[
-\%\text{ Line Regulation} = \frac{\Delta V_o}{\Delta V_{in}} \times 100
-\]
-
-where \(\Delta V_o\) is the change in output voltage and \(\Delta V_{in}\) is the change in input voltage.
-
-**2. Percentage load regulation**
-
-\[
-\%\text{ Load Regulation} = \frac{V_{NL}-V_{FL}}{V_{FL}} \times 100
-\]
-
-where \(V_{NL}\) is the no-load output voltage and \(V_{FL}\) is the full-load output voltage.
-
-**3. Series resistor**
-
-\[
-R_s = \frac{V_{in}-V_Z}{I_Z+I_L}
-\]
-
-where \(V_{in}\) is the input voltage, \(V_Z\) is the Zener voltage, \(I_Z\) is the Zener current and \(I_L\) is the load current.
+ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
 
 ## Precautions
 
