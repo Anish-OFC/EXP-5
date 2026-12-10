@@ -39,7 +39,6 @@ In a Zener voltage regulator, the Zener diode is connected in parallel with the 
 
 ## Circuit Diagrams
 
-The screenshots below are from the [provided EXP-5 example repository](https://github.com/aathish-16/EXP-5). They are reference images from that example, not records of this repository's own experiment.
 
 ### 1. Line Regulation Circuit
 
