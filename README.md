@@ -39,13 +39,15 @@ In a Zener voltage regulator, the Zener diode is connected in parallel with the 
 
 ## Circuit Diagrams
 
+The screenshots below are from the [provided EXP-5 example repository](https://github.com/aathish-16/EXP-5). They are reference images from that example, not records of this repository's own experiment.
+
 ### 1. Line Regulation Circuit
 
-> **Insert the line regulation circuit diagram here.**
+![Line-regulation Zener circuit from the example](https://github.com/user-attachments/assets/a51e52ea-fd23-4488-ad6b-87478dbae3b0)
 
 ### 2. Load Regulation Circuit
 
-> **Insert the load regulation circuit diagram here.**
+![Load-regulation Zener circuit from the example](https://github.com/user-attachments/assets/54857b38-eb03-4e2b-978f-2829e5b53a42)
 
 ## Procedure
 
@@ -74,43 +76,33 @@ In a Zener voltage regulator, the Zener diode is connected in parallel with the 
 
 ### A. Line Regulation
 
-| S. No. | Input Voltage, Vin (V) | Output Voltage, Vo (V) | Remarks |
-|---:|---:|---:|---|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
+The reference readings shown below are from the linked example repository, not measurements from this report's own run.
+
+![Line-regulation tabulation from the example](https://github.com/user-attachments/assets/847fa15c-3d68-4a71-83b4-d55faa83dd18)
 
 ### B. Load Regulation
 
-| S. No. | Load Resistance (Ω) | Output Voltage, Vo (V) | Remarks |
-|---:|---:|---:|---|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
+![Load-regulation tabulation from the example](https://github.com/user-attachments/assets/8a4df163-a891-4eba-8a15-ce8f325d0080)
 
 ## Proteus Simulation
 
 ### 1. Line Regulation Simulation
 
-> **Insert the Proteus circuit screenshot and output readings here.**
+![Line-regulation Proteus simulation from the example](https://github.com/user-attachments/assets/69690267-193b-4184-b218-61967e971b45)
 
 ### 2. Load Regulation Simulation
 
-> **Insert the Proteus circuit screenshot and output readings here.**
+![Load-regulation Proteus simulation from the example](https://github.com/user-attachments/assets/f2d56ff2-a696-4ca4-9037-e2e32b4a85c3)
 
 ## Model Graphs
 
 ### 1. Line Regulation Graph
 
-> **Draw or insert the line regulation graph here.**
+![Line-regulation graph from the example](https://github.com/user-attachments/assets/55563fcd-75cb-436d-9728-f9a75a58f10a)
 
 ### 2. Load Regulation Graph
 
-> **Draw or insert the load regulation graph here.**
+![Load-regulation graph from the example](https://github.com/user-attachments/assets/eac7551e-f6ef-4ebe-b46b-0741f7acc959)
 
 ## Formulae
 
@@ -150,7 +142,3 @@ where \(V_{in}\) is the input voltage, \(V_Z\) is the Zener voltage, \(I_Z\) is 
 ## Result
 
 The operation of the Zener diode as a voltage regulator was studied. Line regulation and load regulation are to be calculated from the observed readings.
-
-## Notes
-
-> **Write additional notes here.**
